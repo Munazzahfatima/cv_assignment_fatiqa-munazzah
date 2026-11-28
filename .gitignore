@@ -1,0 +1,11 @@
+# dataset (download separately, see README) and local environment
+data/
+*.zip
+.venv/
+
+# caches (regenerated automatically)
+assignment 1/proj/results/dense_sift_cache.npz
+assignment 2/outputs/features/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc

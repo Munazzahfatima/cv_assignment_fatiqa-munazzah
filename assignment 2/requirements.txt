@@ -1,0 +1,16 @@
+# Exact versions used to produce the reported numbers (Python 3.12, CPU only).
+# For PyTorch CPU wheels:  pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+torchvision==0.29.2
+timm==1.0.31
+huggingface_hub==2.5.0
+safetensors==0.8.0
+numpy==2.5.4
+pandas==3.1.1
+scikit-learn==1.6.1
+matplotlib==3.9.2
+seaborn==0.13.2
+pillow==13.0.0
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0
