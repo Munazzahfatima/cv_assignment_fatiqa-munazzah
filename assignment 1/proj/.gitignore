@@ -1,4 +1,0 @@
-data/
-results/dense_sift_cache.npz
-__pycache__/
-*.pyc
